@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy policy for EasyCap Recorder &amp; Viewer</title>
+  <link rel="canonical" href="https://krixoko.github.io/easycap-privacy/">
+  <link rel="alternate" hreflang="de" href="https://krixoko.github.io/easycap-privacy/de.html">
+  <link rel="alternate" hreflang="en" href="https://krixoko.github.io/easycap-privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://krixoko.github.io/easycap-privacy/">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #EEF0F3;
+      --surface: #FFFFFF;
+      --fg: #0B0C0E;
+      --muted: #4A5260;
+      --accent: #1F2DE6;
+      --hairline: rgba(11, 12, 14, 0.14);
+      font: 17px/1.65 system-ui, -apple-system, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0B0C0E;
+        --surface: #16181C;
+        --fg: #EEF0F3;
+        --muted: #A3ABB8;
+        --accent: #7C9BFF;
+        --hairline: rgba(238, 240, 243, 0.14);
+      }
+    }
+    body {
+      max-width: 46rem;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem 3rem;
+      background: var(--bg);
+      color: var(--fg);
+    }
+    nav {
+      display: flex;
+      justify-content: flex-end;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--hairline);
+      margin-bottom: 1.75rem;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    h1, h2 { line-height: 1.25; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; }
+    .meta { color: var(--muted); }
+    address { font-style: normal; }
+  </style>
+</head>
+<body>
+<nav><a href="de.html" hreflang="de">Deutsch</a></nav>
+<main>
+  <h1>Privacy policy for EasyCap Recorder &amp; Viewer</h1>
+  <p class="meta">Last updated 10 December 2026</p>
+
+  <h2>Controller and contact</h2>
+  <address>
+    Alex Ovcinnikov<br>
+    c/o IP-Management #6542<br>
+    Ludwig-Erhard-Straße 18<br>
+    20459 Hamburg, Germany<br>
+    <a href="mailto:kroxoko@gmail.com">kroxoko@gmail.com</a>
+  </address>
+
+  <h2>Pictures, sound and recordings stay on your device</h2>
+  <p>EasyCap Recorder &amp; Viewer shows and records the picture and sound of a USB video capture stick (EasyCap or UVC grabber) that you connect to your phone. The picture is processed on the device. Photos and videos are saved only where you choose: the Movies and Pictures folders of your phone or a folder you pick. The app has no user account, no cloud service and sends no pictures, sound or recordings to the developer.</p>
+  <p>Settings (mode, picture settings per stick model, recording options, theme) are stored in private app storage. If Android backup is on for your Google account, Android may include these settings in the device backup that Google stores for you.</p>
+  <p>The diagnostics screen can create a text report with the stick's USB IDs, counters and a technical log. It contains no pictures. It leaves your phone only if you share it yourself.</p>
+
+  <h2>Permissions used on device</h2>
+  <ul>
+    <li><strong>USB access:</strong> Android asks you once per stick. The app uses it only to read the picture and sound of the capture stick.</li>
+    <li><strong>Microphone (<code>RECORD_AUDIO</code>), optional:</strong> requested only when sound comes through Android's USB audio from the stick or when you choose the phone microphone as sound source. Sound is used for the live monitor and your recordings and stays on the device.</li>
+    <li><strong>Foreground service and notifications (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>, <code>POST_NOTIFICATIONS</code>):</strong> keep the live view and a running recording going in the background and in picture-in-picture, and show a notification with stop buttons.</li>
+    <li><strong>Storage on Android 8 and 9 (<code>WRITE_EXTERNAL_STORAGE</code>, <code>READ_EXTERNAL_STORAGE</code>):</strong> save recordings to the shared folders. Newer Android versions need no storage permission.</li>
+    <li><strong>Vibration and wake lock:</strong> the optional alarm when the picture signal is lost (FPV, reversing camera) and keeping a recording running.</li>
+    <li><strong>Network access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> used only by Google AdMob, the Google User Messaging Platform (UMP) and Google Play Billing. Viewing and recording work offline.</li>
+  </ul>
+
+  <h2>Advertising and consent</h2>
+  <p>The free version shows an anchored adaptive Google AdMob banner on the start screen, the library and the settings only, never on the live picture. Google may process IP addresses, approximate location, device or advertising identifiers, ad interactions and diagnostics to deliver, measure and protect ads. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner apps</a>.</p>
+  <p>The Google User Messaging Platform checks on startup whether consent is required in your region. Ads are requested only after that check allows it (Article 6(1)(a) GDPR where consent applies). Where privacy options apply, you can review or withdraw your choices at any time under <strong>Settings → Privacy options</strong>.</p>
+
+  <h2>One-time purchase (Remove ads)</h2>
+  <p>Google Play processes the optional one-time purchase <em>Remove ads</em> (<code>remove_ads</code>) through your Google Play account. The app receives only the purchase confirmation and entitlement status needed to remove the banner (Article 6(1)(b) GDPR). Payment details stay with Google Play.</p>
+
+  <h2>Deletion, children and your rights</h2>
+  <p>You can delete photos and videos in the app's library or in any file manager, and remove all settings by clearing the app's storage or uninstalling it. Recordings you saved stay in your folders until you delete them. The app is not directed at children under 13 (or the applicable local minimum age).</p>
+  <p>GitHub Pages hosts this page and processes technical connection data such as IP addresses; this page uses no analytics or advertising scripts. If you email the controller, your address and message are used only to answer your request. Under the GDPR you have the right of access, rectification, erasure, restriction, data portability, objection and to lodge a complaint with a supervisory authority.</p>
+</main>
+</body>
+</html>

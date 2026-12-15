@@ -15,7 +15,7 @@
 </head>
 <body id="top">
 <a class="skip" href="#content">Datenschutzerklärung</a>
-<header class="bar frame"><div class="brand"><img src="privacy-icon.png" width="48" height="48" alt=""><bdi>EasyCap Recorder &amp; Viewer</bdi></div><div class="switch"><span aria-current="page">DE</span><a lang="en" hreflang="en" href="index.html" aria-label="English">EN</a></div></header>
+<header class="bar frame"><div class="brand"><img src="privacy-icon.png" width="48" height="48" alt=""><bdi>USB Video Recorder for VHS · EasyCap Recorder &amp; Viewer</bdi></div><div class="switch"><span aria-current="page">DE</span><a lang="en" hreflang="en" href="index.html" aria-label="English">EN</a></div></header>
 <nav class="frame documents" aria-label="Dokumente"><span aria-current="page">Datenschutz</span><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></nav>
 <main id="content">
 <div class="hero"><div class="intro frame">
@@ -47,9 +47,10 @@
 <ul>
 <li><strong>USB-Zugriff:</strong> Android fragt einmal je Grabber. Die App nutzt ihn nur, um Bild und Ton des Grabbers zu lesen.</li>
 <li><strong>Mikrofon (<code>RECORD_AUDIO</code>), optional:</strong> wird nur angefragt, wenn der Ton über Androids USB-Audio vom Grabber kommt oder du das Handymikrofon als Tonquelle wählst. Der Ton dient der Wiedergabe und deinen Aufnahmen und bleibt auf dem Gerät.</li>
-<li><strong>Vordergrunddienst und Benachrichtigungen (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>, <code>POST_NOTIFICATIONS</code>):</strong> halten Livebild und laufende Aufnahme im Hintergrund und im Bild-in-Bild-Modus aktiv und zeigen eine Benachrichtigung mit Stopp-Tasten.</li>
+<li><strong>Kamera (<code>CAMERA</code>) für USB-Video</strong> – Ab Android 9 fragt die App beim Öffnen eines UVC-Grabbers nach der Kamerafreigabe. Ohne sie kann Android die USB-Videoverbindung verweigern. Die App öffnet keine eingebaute Handykamera.</li>
+<li><strong>Sichtbarkeit der App</strong> – Livebild und Aufnahme laufen nur, solange die App sichtbar ist, auch im manuell geöffneten Bild-in-Bild-Fenster. Sobald die App nicht mehr sichtbar ist, beendet sie die Aufnahme, gibt den Toneingang frei und trennt die USB-Sitzung.</li>
 <li><strong>Speicher unter Android 8 und 9 (<code>WRITE_EXTERNAL_STORAGE</code>, <code>READ_EXTERNAL_STORAGE</code>):</strong> Speichern der Aufnahmen in den gemeinsamen Ordnern. Neuere Android-Versionen brauchen keine Speicherberechtigung.</li>
-<li><strong>Vibration und Wach-Sperre:</strong> der optionale Alarm bei Signalverlust (FPV, Rückfahrkamera) und eine weiterlaufende Aufnahme.</li>
+<li><strong>Vibration und Bildschirm</strong> – Bei Signalverlust ist ein Vibrationsalarm möglich. Während der Aufnahme bleibt der Bildschirm in der Liveansicht eingeschaltet.</li>
 <li><strong>Netzwerkzugriff (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> für Google AdMob, Google Analytics für Firebase (ab 1.0.2), die Google User Messaging Platform (UMP) und Google Play Billing. Ansehen und Aufnehmen funktionieren offline.</li>
 </ul>
 <h2 id="section-5">Werbung und Einwilligung</h2>
@@ -65,5 +66,5 @@
 <h2 id="section-9">Diese Seite und deine Rechte</h2><p>Wenn du mir schreibst, nutze ich deine E-Mail-Adresse und den Inhalt deiner Nachricht, um deine Anfrage zu beantworten. Sende nur die Angaben, die ich dafür brauche.</p>
 </article>
 </div></main>
-<footer class="frame bottom"><bdi>EasyCap Recorder &amp; Viewer</bdi><a href="#top">Nach oben ↑</a></footer>
+<footer class="frame bottom"><bdi>USB Video Recorder for VHS · EasyCap Recorder &amp; Viewer</bdi><a href="#top">Nach oben ↑</a></footer>
 </body></html>

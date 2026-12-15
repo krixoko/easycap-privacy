@@ -15,7 +15,7 @@
 </head>
 <body id="top">
 <a class="skip" href="#content">Privacy policy</a>
-<header class="bar frame"><div class="brand"><img src="privacy-icon.png" width="48" height="48" alt=""><bdi>EasyCap Recorder &amp; Viewer</bdi></div><div class="switch"><a lang="de" hreflang="de" href="de.html" aria-label="Deutsch">DE</a><span aria-current="page">EN</span></div></header>
+<header class="bar frame"><div class="brand"><img src="privacy-icon.png" width="48" height="48" alt=""><bdi>USB Video Recorder for VHS · EasyCap Recorder &amp; Viewer</bdi></div><div class="switch"><a lang="de" hreflang="de" href="de.html" aria-label="Deutsch">DE</a><span aria-current="page">EN</span></div></header>
 <nav class="frame documents" aria-label="Documents"><span aria-current="page">Privacy</span><a href="terms.html">Terms of use</a></nav>
 <main id="content">
 <div class="hero"><div class="intro frame">
@@ -47,9 +47,10 @@
 <ul>
 <li><strong>USB access:</strong> Android asks you once per stick. The app uses it only to read the picture and sound of the capture stick.</li>
 <li><strong>Microphone (<code>RECORD_AUDIO</code>), optional:</strong> requested only when sound comes through Android's USB audio from the stick or when you choose the phone microphone as sound source. Sound is used for the live monitor and your recordings and stays on the device.</li>
-<li><strong>Foreground service and notifications (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>, <code>POST_NOTIFICATIONS</code>):</strong> keep the live view and a running recording going in the background and in picture-in-picture, and show a notification with stop buttons.</li>
+<li><strong>Camera (<code>CAMERA</code>) for USB video</strong> – On Android 9 and later, the app requests camera access when opening a UVC capture device. Android may block USB video if you decline. The app does not open the phone’s built-in cameras.</li>
+<li><strong>App visibility</strong> – Preview and recording work while the app is visible, including in a picture-in-picture window you open manually. When the app is hidden, it stops recording, releases the audio input and closes the USB session.</li>
 <li><strong>Storage on Android 8 and 9 (<code>WRITE_EXTERNAL_STORAGE</code>, <code>READ_EXTERNAL_STORAGE</code>):</strong> save recordings to the shared folders. Newer Android versions need no storage permission.</li>
-<li><strong>Vibration and wake lock:</strong> the optional alarm when the picture signal is lost (FPV, reversing camera) and keeping a recording running.</li>
+<li><strong>Vibration and display</strong> – An optional vibration alert signals a loss of video. The live view keeps the screen on while recording.</li>
 <li><strong>Network access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> used by Google AdMob, Google Analytics for Firebase (from 1.0.2), the Google User Messaging Platform (UMP) and Google Play Billing. Viewing and recording work offline.</li>
 </ul>
 <h2 id="section-5">Advertising and consent</h2>
@@ -65,5 +66,5 @@
 
 </article>
 </div></main>
-<footer class="frame bottom"><bdi>EasyCap Recorder &amp; Viewer</bdi><a href="#top">Back to top ↑</a></footer>
+<footer class="frame bottom"><bdi>USB Video Recorder for VHS · EasyCap Recorder &amp; Viewer</bdi><a href="#top">Back to top ↑</a></footer>
 </body></html>
